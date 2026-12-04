@@ -1,0 +1,18 @@
+{
+  "name": "maze-hunter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MAZE HUNTER — Enter the Maze. Outsmart the Hunters. A classic arcade maze-chase browser game engineered from reverse-engineering research.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vitest": "^3.0.8"
+  }
+}

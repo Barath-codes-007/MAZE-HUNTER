@@ -1,0 +1,23 @@
+{
+  "engine": "WebAudioProceduralSynth",
+  "version": "1.0.0",
+  "copyrightFreeOriginal": true,
+  "cues": [
+    "menu_hover",
+    "menu_select",
+    "intro_fanfare",
+    "pellet_chomp_a",
+    "pellet_chomp_b",
+    "energizer_pickup",
+    "frightened_loop",
+    "ghost_eaten",
+    "eyes_retreat",
+    "bonus_pickup",
+    "extra_life",
+    "player_death",
+    "level_clear",
+    "victory",
+    "game_over",
+    "siren"
+  ]
+}

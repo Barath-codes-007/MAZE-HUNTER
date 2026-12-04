@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#050918" />
+    <title>MAZE HUNTER — Enter the Maze. Outsmart the Hunters.</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="scanlines" class="scanlines-overlay hidden"></div>
+
+      <!-- Menu / Sub-Screens Layer -->
+      <section id="menu-layer" aria-label="Main Menu"></section>
+
+      <!-- Active Gameplay Shell -->
+      <main id="game-shell" class="hidden">
+        <header class="topbar">
+          <div class="topbar-brand">MAZE HUNTER</div>
+          <div class="topbar-actions">
+            <button id="btn-pause" class="icon-btn" title="Pause (P)">PAUSE</button>
+            <button id="btn-restart" class="icon-btn" title="Restart (R)">RESTART</button>
+            <button id="btn-mute" class="icon-btn" title="Mute Audio (M)">SFX ON</button>
+            <button id="btn-settings-ingame" class="icon-btn" title="Settings">GEAR</button>
+            <button id="btn-fullscreen" class="icon-btn" title="Fullscreen (F)">FULL</button>
+            <button id="btn-exit-menu" class="icon-btn" title="Exit to Menu">MENU</button>
+          </div>
+        </header>
+
+        <div class="stage-wrap">
+          <canvas id="game-canvas" aria-label="Maze Hunter Game Canvas"></canvas>
+        </div>
+
+        <div id="touch-controls" class="touch-controls">
+          <div class="dpad" role="group" aria-label="Directional Pad">
+            <button class="dpad-btn dpad-up" data-dir="UP" aria-label="Move Up">▲</button>
+            <button class="dpad-btn dpad-left" data-dir="LEFT" aria-label="Move Left">◀</button>
+            <div class="dpad-center" aria-hidden="true"></div>
+            <button class="dpad-btn dpad-right" data-dir="RIGHT" aria-label="Move Right">▶</button>
+            <button class="dpad-btn dpad-down" data-dir="DOWN" aria-label="Move Down">▼</button>
+          </div>
+          <div class="touch-side-actions">
+            <button id="touch-pause-btn" class="touch-action-btn">PAUSE</button>
+            <button id="touch-restart-btn" class="touch-action-btn">RETRY</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Pause / Game Over / Victory Modal -->
+      <div id="overlay-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+        <div id="overlay-card" class="modal-card"></div>
+      </div>
+
+      <!-- Settings Drawer -->
+      <aside id="settings-drawer" class="settings-drawer hidden" aria-label="Settings">
+        <div class="screen-header">
+          <h2>SETTINGS</h2>
+          <button id="btn-close-settings" class="btn-back">✕ CLOSE</button>
+        </div>
+        <div class="scroll-body">
+          <label class="setting-row">
+            <span>Master Volume</span>
+            <input id="opt-volume" type="range" min="0" max="1" step="0.05" />
+          </label>
+          <label class="setting-row">
+            <span>Mute Audio</span>
+            <input id="opt-mute" type="checkbox" />
+          </label>
+          <label class="setting-row">
+            <span>Swipe Controls</span>
+            <input id="opt-swipe" type="checkbox" />
+          </label>
+          <label class="setting-row">
+            <span>On-Screen D-Pad</span>
+            <select id="opt-touchpad">
+              <option value="auto">Auto (Mobile/Touch)</option>
+              <option value="always">Always On</option>
+              <option value="off">Off</option>
+            </select>
+          </label>
+          <label class="setting-row">
+            <span>Particles &amp; Glow FX</span>
+            <input id="opt-particles" type="checkbox" />
+          </label>
+          <label class="setting-row">
+            <span>Show Hunter AI Targets</span>
+            <input id="opt-targets" type="checkbox" />
+          </label>
+          <label class="setting-row">
+            <span>Classic UP-Overflow Bug</span>
+            <input id="opt-upbug" type="checkbox" />
+          </label>
+          <label class="setting-row">
+            <span>CRT Scanline Overlay</span>
+            <input id="opt-scanlines" type="checkbox" />
+          </label>
+          <button id="btn-reset-save" class="btn-arcade btn-accent">RESET ALL SAVED DATA</button>
+        </div>
+      </aside>
+
+      <div id="toast-banner" class="toast-banner hidden"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

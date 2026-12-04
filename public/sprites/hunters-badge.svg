@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 36">
+  <rect width="128" height="36" rx="8" fill="#070e26" stroke="#1e6bff" stroke-width="1.5"/>
+  <!-- Blinky -->
+  <path d="M12 28 V16 A8 8 0 0 1 28 16 V28 L24 24 L20 28 L16 24 Z" fill="#ff2a4b"/>
+  <circle cx="17" cy="15" r="2.2" fill="#fff"/><circle cx="23" cy="15" r="2.2" fill="#fff"/>
+  <circle cx="16.5" cy="15" r="1.1" fill="#0d2b7a"/><circle cx="22.5" cy="15" r="1.1" fill="#0d2b7a"/>
+  <!-- Pinky -->
+  <path d="M40 28 V16 A8 8 0 0 1 56 16 V28 L52 24 L48 28 L44 24 Z" fill="#ff8ad8"/>
+  <circle cx="45" cy="15" r="2.2" fill="#fff"/><circle cx="51" cy="15" r="2.2" fill="#fff"/>
+  <circle cx="44.5" cy="15" r="1.1" fill="#0d2b7a"/><circle cx="50.5" cy="15" r="1.1" fill="#0d2b7a"/>
+  <!-- Inky -->
+  <path d="M68 28 V16 A8 8 0 0 1 84 16 V28 L80 24 L76 28 L72 24 Z" fill="#23e6ff"/>
+  <circle cx="73" cy="15" r="2.2" fill="#fff"/><circle cx="79" cy="15" r="2.2" fill="#fff"/>
+  <circle cx="72.5" cy="15" r="1.1" fill="#0d2b7a"/><circle cx="78.5" cy="15" r="1.1" fill="#0d2b7a"/>
+  <!-- Clyde -->
+  <path d="M96 28 V16 A8 8 0 0 1 112 16 V28 L108 24 L104 28 L100 24 Z" fill="#ff9f2e"/>
+  <circle cx="101" cy="15" r="2.2" fill="#fff"/><circle cx="107" cy="15" r="2.2" fill="#fff"/>
+  <circle cx="100.5" cy="15" r="1.1" fill="#0d2b7a"/><circle cx="106.5" cy="15" r="1.1" fill="#0d2b7a"/>
+</svg>
