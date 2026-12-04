@@ -128,6 +128,8 @@ npm test
 
 ---
 
+🎮 **Live Demo:** https://barath-codes-007.github.io/MAZE-HUNTER/
+
 ## Research Documentation
 
 Detailed Phase 1 technical research is available in [research/RESEARCH_REPORT.md](research/RESEARCH_REPORT.md), covering:
