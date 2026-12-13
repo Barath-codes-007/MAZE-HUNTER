@@ -147,3 +147,9 @@ Detailed Phase 1 technical research is available in [research/RESEARCH_REPORT.md
 - **Author:** Barath
 - **Original Research Reference:** *The Pac-Man Dossier* (Jamey Pittman) & classic arcade technical documentation.
 - **Compliance:** 100% original code, vector/canvas artwork, and procedural audio synthesis. No proprietary ROMs or copyrighted assets are included.
+
+---
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](./LICENSE).
